@@ -28,7 +28,8 @@ export const utils_get_capsule = (reTry: boolean = true) => {
     Capsule = { bottom: 83, height: 32, left: 296, right: 383, top: 51, width: 87 };
   }
   const windowInfo = Taro.getWindowInfo();
-  const heightOnlyTop = windowInfo.statusBarHeight ?? 0 + Capsule.height ?? 0 + (Capsule.top - (windowInfo.statusBarHeight ?? 0)) * 2;
+  const statusBarHeight = windowInfo.statusBarHeight ?? 0; // h5 等平台不返回该字段
+  const heightOnlyTop = statusBarHeight + Capsule.height + (Capsule.top - statusBarHeight) * 2;
   const capLeft = windowInfo.windowWidth - Capsule?.right;
   return {
     Capsule,
