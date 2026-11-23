@@ -19,7 +19,6 @@
 -   **小程序框架**: [Taro](https://taro.zone/)
 -   **Web 框架**: [Next.js](https://nextjs.org/)
 -   **代码规范**:
-    -   Commitlint: 检查 Git 提交信息格式，仅提示告警，不阻断提交。
     -   ESLint: 用于代码风格检查。
     -   Husky: 用于设置 Git Hooks。
 -   **发布工具**: [release-it](https://github.com/release-it/release-it)

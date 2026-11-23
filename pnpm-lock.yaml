@@ -19,12 +19,6 @@ importers:
       '@changesets/cli':
         specifier: ^3.0.3
         version: 3.0.3
-      '@commitlint/cli':
-        specifier: ^21.2.4
-        version: 21.2.4(conventional-commits-parser@7.1.4)(typescript@5.9.2)
-      '@commitlint/config-conventional':
-        specifier: ^21.2.4
-        version: 21.2.4
       '@types/node':
         specifier: ^26.6.5
         version: 26.6.6
